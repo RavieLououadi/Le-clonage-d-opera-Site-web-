@@ -1,0 +1,574 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: auto;
+    width: auto;
+    background-color: black;
+}
+
+
+.con1{
+    height: 780px;
+    width: 68px;
+    background-color: rgb(32, 32, 95);
+}
+.con1 img{
+    height: 23px;
+    width: 25px;
+    margin-left: 23px;
+    padding-top: 12px;
+}
+
+
+.con2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 0;
+    height: 50px;
+    width: 1135px;
+    margin-left: 70px;
+    border-radius: 8px;
+}
+.con2 .acces{
+    height: 39px;
+    width: 200px;
+    background-color: rgb(59, 59, 113);
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    border-radius: 6px;
+    margin-left: 5px;
+}
+.con2 .acces i{
+    margin-left: 12px;
+}
+
+.con2 .acces1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    top: 0;
+    position: absolute;
+    margin-top: 15px;
+}
+.con2 .acces1 i{
+    color: white;
+}
+
+.droite{
+    margin-left: 700px; 
+}
+
+.droite i{
+    margin-right: 29px;
+    color: white;
+}
+
+.droite i:hover{
+    animation: 2s identifier ;
+    font-size: 15px;
+}
+
+.fa-minus{
+    margin-top: 5px;
+}
+
+.fa-times:hover{
+    background-color: red;
+}
+
+
+.fa-home {
+    color: white;
+    margin-left: 25px;
+    margin-top: 19px;
+}
+.fa-home:hover{
+    color: rgb(59, 59, 113);
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-star{
+    margin-left: 25px;
+    margin-top: 22px;
+}
+.fa-star:hover{
+    color: rgb(219, 189, 82);
+    animation: 2s identifier ;
+}
+.fa-square-whatsapp{
+    margin-left: 25px;
+    margin-top: 100px;
+    color: greenyellow;
+}
+.fa-square-whatsapp:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-tiktok{
+    margin-left: 23px;
+    margin-top: 22px;
+    color: white;
+    border: 2px solid black;
+}
+.fa-tiktok:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-spotify{
+    margin-left: 25px;
+    margin-top: 22px;
+    color: green;
+}
+.fa-spotify:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-facebook-messenger{
+    margin-left: 25px;
+    margin-top: 22px;
+    color: aqua;
+}
+
+.fa-facebook-messenger:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-linkedin-in{
+    margin-left: 25px;
+    margin-top: 22px;
+    color: white;
+}
+.fa-linkedin-in:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+.fa-heart{
+    margin-left: 25px;
+    margin-top: 130px;
+    color: black;
+}
+.fa-heart:hover{
+    color: red;
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-clock{
+    margin-left: 25px;
+    margin-top: 22px;
+    color: rgb(151, 133, 133);
+}
+.fa-clock:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+.fa-ellipsis-h{
+    margin-left: 25px;
+    margin-top: 22px;
+    color: white;
+}
+.fa-ellipsis-h:hover{
+    animation: 2s identifier ;
+    font-size: 20px;
+}
+
+@keyframes identifier {
+    0%,100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+}
+
+.fa-plus-circle{
+    margin-left: 220px;
+    padding-top: -5px;
+    text-decoration: none;
+}
+
+.barre{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: rgb(32, 32, 95);
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 0;
+    height: 50px;
+    width: 1090px;
+    margin-left: 70px;
+    margin-top: 50px;
+    border-radius: 8px;
+}
+.cube{
+    background-color: rgb(32, 32, 95);
+    height: 50px;
+    width: 43px;
+    margin-left: 350px;
+    top: 0;
+    position: absolute;
+    border-radius: 8px;
+}
+
+.cube i{
+    margin-top: 16px;
+    margin-left: 13px;
+    color: white;
+}
+
+.zero{
+    color: white;
+    margin-left: 12px;
+}
+.barre input{
+    width: 350px;
+    color: white;
+}
+input{
+    background: transparent;
+    border: none;
+    outline: none;
+}
+.recherche1:hover{
+    background-color: rgb(125, 125, 192);
+    font-size: 19px;
+    border-radius: 5px;
+}
+input::placeholder{
+    color: white;
+    border-radius: 23px;
+}
+
+.barre .signe{
+    margin-top: 12px;
+    color: white;
+}
+
+.signe .un{
+    margin-left: 23px;
+    color: white;
+}
+
+.barre .deux{
+    margin-left: 24px;
+    margin-top: 12px;
+    color: white;
+}
+
+.barre .fa-search{
+    margin-left: 44px;
+}
+
+.droite2{
+    margin-top: 15px;
+    margin-left: 200px;
+    margin-right: 12px; 
+}
+
+.fa-camera{
+    margin-right: 200px;
+    right: 0;
+    position: absolute;
+    color: white;
+}
+
+.fa-download{
+    margin-right: 150px;
+    right: 0;
+    position: absolute;
+    color: white;
+}
+
+.fa-battery-half{
+    margin-top: 1px;
+    right: 0;
+    position: absolute;
+    margin-right: 109px;
+    color: rgb(64, 64, 158);
+}
+
+.fa-sliders-h{
+    margin-right: 70px;
+    color: white;
+    margin-top: 1px;
+    right: 0;
+    position: absolute;
+}
+
+.fa-user{
+    right: 0px;
+    position: absolute;
+    margin-right: 30px;
+    color: white;
+}
+
+.barre3{
+    background-color: rgb(32, 32, 95);
+    top: 0;
+    position: absolute;
+    height: 70px;
+    width: 1138px;
+    margin-left: 70px;
+    margin-top: 107px;
+    border-radius: 8px;
+}
+
+.mage{
+    height: 30px;
+    width: 35px;
+    margin-left: 13px;
+    padding-top: 15px;
+}
+
+.p1{
+    top: 0;
+    position: absolute;
+    margin-left: 55px;
+    margin-top: 12px;
+    color: white;
+}
+
+.p2{
+    top: 0;
+    position: absolute;
+    margin-left: 55px;
+    margin-top: 40px;
+    color: rgb(210, 207, 207);
+    letter-spacing: -1px;
+}
+
+.tard{
+    top: 0;
+    position: absolute;
+    margin-left: 795px;
+    margin-top: 15px;
+    height: 40px;
+    width: 90px;
+    background-color: rgb(56, 56, 189);
+    border-radius: 12px;
+}
+
+.tard p{
+    margin-left: 12px;
+    color: white;
+}
+
+.soumettre{
+    top: 0;
+    position: absolute;
+    margin-left: 890px;
+    margin-top: 20px;
+}
+
+button{
+    background: transparent;
+    height: 30px;
+    width: 240px;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+}
+
+.soum:hover{
+    background-color: rgb(125, 125, 192);
+    border-radius: 5px;
+}
+
+.lebody{
+    background-color: rosybrown;
+    height: 600px;
+    width: 1138px;
+    top: 0;
+    position: absolute;
+    margin-left: 70px;
+    margin-top: 180px;
+    background-image: url('https://tse4.mm.bing.net/th/id/OIP.pzQClb5v9GzsXbMPFBHM1wHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.imager{
+    height: 455px;
+    width: 1138px;
+    top: 0;
+    position: absolute;
+}
+
+.oslo{
+    color: white;
+    margin-left: 12px;
+    margin-top: 45px;
+}
+
+.fleche{
+    top: 0;
+    position: absolute;
+    margin-left: 70px;
+    background-color: rgb(56, 56, 189);
+    margin-top: 30px;
+    height: 40px;
+    width: 150px;
+    border-radius: 60px;
+    color: white;
+    
+}
+
+.fleche p{
+    text-align: center;
+}
+
+.fa-cloud-rain{
+    margin-top: 8px;
+    margin-left: 10px;
+    color: white;
+}
+
+.celcus{
+    top: 0;
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 85px;
+    color: white;
+}
+
+.google{
+    height: 29px;
+    width: 30px;
+    left: 0;
+    position: absolute;
+    background-color: white;
+    height: 50px;
+    width: 650px;
+    margin-left: 250px;
+    margin-top: 30px;
+    border-radius: 34px;    
+}
+
+.gogo{
+    height: 29px;
+    width: 30px;
+    left: 0;
+    position: absolute;    
+}
+
+.limage{
+    height: 27px;
+    width: 35px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.in{
+    background-color: white;
+    height: 30px;
+    width: 550px;
+    margin-left: 80px;
+    margin-top: 10px;
+    border-radius: 34px;
+    /*caret-color: transparent;*/
+}
+
+.in::placeholder{
+    color: gray;
+    padding-left: 50px;
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+
+#cherche{
+    color: gray;
+}
+
+
+.boute{
+    left: 0;
+    top: 0;
+    position: absolute;
+    margin-left: 530px;
+    margin-top: 10px;
+    height: 30px;
+    width: 100px;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr;
+    margin-top: 100px;
+    gap: 34px;
+    
+}
+
+.booking{
+    height: 90px;
+    width: 180px;
+    background-image: url('https://tse2.mm.bing.net/th/id/OIP.aLAKULb7zLSmyFF-RhmW2wHaFh?r=0&pid=ImgDet&w=178&h=132&c=7&dpr=1.5&o=7&rm=3');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 23px;
+}
+
+.amazon{
+    height: 90px;
+    width: 180px;
+    background-color: rgb(146, 29, 29);
+    border-radius: 23px;
+    background-image: url('https://tse3.mm.bing.net/th/id/OIP.JXSMWyGtciYrRSwWEyVRJwAAAA?r=0&pid=ImgDet&w=178&h=118&c=7&dpr=1.5&o=7&rm=3');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.youtube{
+    height: 90px;
+    width: 180px;
+    background-color: rgb(245, 71, 71);
+    border-radius: 23px;
+    background-image: url('https://tse2.mm.bing.net/th/id/OIP.SZJ6rIgDtMuO5lbJBR7HwwHaD4?r=0&w=802&h=420&rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.aliExpress{
+    height: 90px;
+    width: 180px;
+    background-color: rgb(205, 205, 24);
+    border-radius: 23px;
+    background-image: url('https://tse3.mm.bing.net/th/id/OIP.NITU2pqVisbVmVLx7y2aDAHaEB?r=0&pid=ImgDet&w=178&h=96&c=7&dpr=1.5&o=7&rm=3');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ajoutfenetre{
+    height: 90px;
+    width: 180px;
+    background: rgb(255, 255, 255, 0.1);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+    border-radius: 23px;
+}
+
+.fa-plus{
+    margin-top: 34px;
+    margin-left: 84px;
+    color: white;
+}
+
